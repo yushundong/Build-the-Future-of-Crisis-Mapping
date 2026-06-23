@@ -1,0 +1,20 @@
+{
+  "name": "rapida-submission-standalone",
+  "version": "1.0.0",
+  "description": "Standalone RAPIDA crisis mapping prototype without Supabase or managed backend dependencies.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check scripts/load-field-catalog.mjs && node --check scripts/reset-data.mjs && node --check scripts/check-health.mjs",
+    "data:load": "node scripts/load-field-catalog.mjs",
+    "data:load:reset": "node scripts/load-field-catalog.mjs --reset",
+    "data:reset": "node scripts/reset-data.mjs",
+    "check:health": "node scripts/check-health.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
